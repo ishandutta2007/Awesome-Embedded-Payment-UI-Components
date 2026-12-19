@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="auto" role="img" aria-label="Awesome Embedded Payment UI Components Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0f1e"/>
+      <stop offset="50%" stop-color="#111936"/>
+      <stop offset="100%" stop-color="#0b132b"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+
+  <!-- Animated Glowing Orbs (Background) -->
+  <circle cx="220" cy="80" r="180" fill="url(#glow1)">
+    <animate attributeName="cx" values="220;280;220" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="80;110;80" dur="8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="240" r="200" fill="url(#glow2)">
+    <animate attributeName="cx" values="980;920;980" dur="11s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="240;200;240" dur="9s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated Payment Flow Line (Background) -->
+  <path d="M 60 270 Q 300 220 600 270 T 1140 260" fill="none" stroke="url(#accentGrad)" stroke-width="2" stroke-opacity="0.25" stroke-dasharray="8 8">
+    <animate attributeName="stroke-dashoffset" values="0;-64" dur="4s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Decorative Floating UI Pills (Bottom/Sides, never overlapping center text) -->
+  <g opacity="0.85">
+    <rect x="80" y="242" width="130" height="32" rx="16" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.4" stroke-width="1">
+      <animate attributeName="y" values="242;236;242" dur="5s" repeatCount="indefinite"/>
+    </rect>
+    <text x="145" y="263" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="600" fill="#7dd3fc">
+      Drop-In Widgets
+      <animate attributeName="y" values="263;257;263" dur="5s" repeatCount="indefinite"/>
+    </text>
+
+    <rect x="230" y="242" width="125" height="32" rx="16" fill="#1e293b" stroke="#818cf8" stroke-opacity="0.4" stroke-width="1">
+      <animate attributeName="y" values="242;248;242" dur="6s" repeatCount="indefinite"/>
+    </rect>
+    <text x="292" y="263" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="600" fill="#a5b4fc">
+      Secure Iframes
+      <animate attributeName="y" values="263;269;263" dur="6s" repeatCount="indefinite"/>
+    </text>
+
+    <rect x="845" y="242" width="130" height="32" rx="16" fill="#1e293b" stroke="#c084fc" stroke-opacity="0.4" stroke-width="1">
+      <animate attributeName="y" values="242;236;242" dur="5.5s" repeatCount="indefinite"/>
+    </rect>
+    <text x="910" y="263" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="600" fill="#d8b4fe">
+      PCI-Conscious
+      <animate attributeName="y" values="263;257;263" dur="5.5s" repeatCount="indefinite"/>
+    </text>
+
+    <rect x="995" y="242" width="125" height="32" rx="16" fill="#1e293b" stroke="#34d399" stroke-opacity="0.4" stroke-width="1">
+      <animate attributeName="y" values="242;248;242" dur="6.5s" repeatCount="indefinite"/>
+    </rect>
+    <text x="1057" y="263" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="600" fill="#6ee7b7">
+      Open Source + SaaS
+      <animate attributeName="y" values="263;269;263" dur="6.5s" repeatCount="indefinite"/>
+    </text>
+  </g>
+
+  <!-- Foreground Title & Subtitle (Always on top, unobstructed) -->
+  <g>
+    <text x="600" y="128" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="40" font-weight="800" fill="#ffffff" letter-spacing="-0.5">
+      Awesome Embedded Payment UI Components
+    </text>
+    <rect x="420" y="148" width="360" height="4" rx="2" fill="url(#accentGrad)"/>
+    <text x="600" y="186" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="18" font-weight="400" fill="#cbd5e1">
+      Curated Ecosystem of Drop-In Checkout Widgets, Secure Iframes &amp; Self-Hosted Libraries
+    </text>
+  </g>
+</svg>
