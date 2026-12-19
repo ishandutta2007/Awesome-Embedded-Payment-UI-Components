@@ -1,6 +1,6 @@
 # Awesome-Embedded-Payment-UI-Components
 
-# Top Embedded Payment UI Components Ecosystem
+## Top Embedded Payment UI Components Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Drop-In Checkout Widgets, Secure Iframes & Self-Hosted Payment UI Libraries*  
