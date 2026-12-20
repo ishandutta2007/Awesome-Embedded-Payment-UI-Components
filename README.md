@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Embedded-Payment-UI-Components/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Embedded-Payment-UI-Components?style=social" alt="GitHub stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Embedded-Payment-UI-Components/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Embedded-Payment-UI-Components?style=social" alt="GitHub_Stars"/></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
@@ -56,27 +56,27 @@ The global **Embedded Payments Market** is estimated at **$30.4 billion to $51.2
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub Stars (descending).*
+*Sorted by GitHub_Stars (descending).*
 
-- **[stripe/react-stripe-js](https://github.com/stripe/react-stripe-js)** [![GitHub stars](https://img.shields.io/github/stars/stripe/react-stripe-js?style=social&color=white)](https://github.com/stripe/react-stripe-js/stargazers)  
+- **[stripe/react-stripe-js](https://github.com/stripe/react-stripe-js)** [![GitHub_Stars](https://img.shields.io/github/stars/stripe/react-stripe-js?style=social&color=white)](https://github.com/stripe/react-stripe-js/stargazers)  
   **Official React wrapper for Stripe.js and Stripe Elements.** Provides prebuilt, customizable React components (`PaymentElement`, `CardElement`, `ExpressCheckoutElement`) with automatic PCI compliance. Best for React and Next.js teams integrating Stripe.
 
-- **[azmenak/react-stripe-checkout](https://github.com/azmenak/react-stripe-checkout)** [![GitHub stars](https://img.shields.io/github/stars/azmenak/react-stripe-checkout?style=social&color=white)](https://github.com/azmenak/react-stripe-checkout/stargazers)  
+- **[azmenak/react-stripe-checkout](https://github.com/azmenak/react-stripe-checkout)** [![GitHub_Stars](https://img.shields.io/github/stars/azmenak/react-stripe-checkout?style=social&color=white)](https://github.com/azmenak/react-stripe-checkout/stargazers)  
   **Lightweight React component for Stripe's classic `checkout.js` modal.** Simple drop-in integration for legacy React projects (for new apps, Stripe recommends `react-stripe-js`).
 
-- **[razorpay/blade](https://github.com/razorpay/blade)** [![GitHub stars](https://img.shields.io/github/stars/razorpay/blade?style=social&color=white)](https://github.com/razorpay/blade/stargazers)  
+- **[razorpay/blade](https://github.com/razorpay/blade)** [![GitHub_Stars](https://img.shields.io/github/stars/razorpay/blade?style=social&color=white)](https://github.com/razorpay/blade/stargazers)  
   **Open-source cross-platform design system powering Razorpay's payment UI.** Supports React Web, React Native, and Svelte, with design tokens, CSS variables, and Blade MCP for AI-assisted development. Trade-off: it's a design system, not a drop-in payment form.
 
-- **[ectoflow/vue-stripe-elements](https://github.com/ectoflow/vue-stripe-elements)** [![GitHub stars](https://img.shields.io/github/stars/ectoflow/vue-stripe-elements?style=social&color=white)](https://github.com/ectoflow/vue-stripe-elements/stargazers)  
+- **[ectoflow/vue-stripe-elements](https://github.com/ectoflow/vue-stripe-elements)** [![GitHub_Stars](https://img.shields.io/github/stars/ectoflow/vue-stripe-elements?style=social&color=white)](https://github.com/ectoflow/vue-stripe-elements/stargazers)  
   **Community-maintained Vue 2 component collection for Stripe.js.** Best for legacy Vue 2 applications already using Stripe. Trade-off: Vue 2 only—not compatible with Vue 3.
 
-- **[richnologies/ngx-stripe](https://github.com/richnologies/ngx-stripe)** [![GitHub stars](https://img.shields.io/github/stars/richnologies/ngx-stripe?style=social&color=white)](https://github.com/richnologies/ngx-stripe/stargazers)  
+- **[richnologies/ngx-stripe](https://github.com/richnologies/ngx-stripe)** [![GitHub_Stars](https://img.shields.io/github/stars/richnologies/ngx-stripe?style=social&color=white)](https://github.com/richnologies/ngx-stripe/stargazers)  
   **Leading open-source Angular wrapper for Stripe.js and Stripe Elements.** Provides modern standalone Angular components, directives, and RxJS-backed services for `PaymentElement` and `ExpressCheckout`.
 
-- **[ectoflow/vue-stripe-js](https://github.com/ectoflow/vue-stripe-js)** [![GitHub stars](https://img.shields.io/github/stars/ectoflow/vue-stripe-js?style=social&color=white)](https://github.com/ectoflow/vue-stripe-js/stargazers)  
+- **[ectoflow/vue-stripe-js](https://github.com/ectoflow/vue-stripe-js)** [![GitHub_Stars](https://img.shields.io/github/stars/ectoflow/vue-stripe-js?style=social&color=white)](https://github.com/ectoflow/vue-stripe-js/stargazers)  
   **Vue 3 components for Stripe.js.** Best for modern Vue 3 teams wanting Stripe Elements integration.
 
-- **[hideokamoto/stripe-pwa-elements](https://github.com/hideokamoto/stripe-pwa-elements)** [![GitHub stars](https://img.shields.io/github/stars/hideokamoto/stripe-pwa-elements?style=social&color=white)](https://github.com/hideokamoto/stripe-pwa-elements/stargazers)  
+- **[hideokamoto/stripe-pwa-elements](https://github.com/hideokamoto/stripe-pwa-elements)** [![GitHub_Stars](https://img.shields.io/github/stars/hideokamoto/stripe-pwa-elements?style=social&color=white)](https://github.com/hideokamoto/stripe-pwa-elements/stargazers)  
   **Framework-agnostic Web Components for Stripe payment UI** built with Stencil.js. Works natively across React, Vue, Svelte, or plain HTML/JS.
 
 ---
